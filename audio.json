@@ -1,0 +1,14 @@
+{
+  "base": "https://github.com/s-hasnain-raza/kisa-audio/releases/download/duas-v1/",
+  "duas": {
+    "kumayl": {
+      "ar": {
+        "file": "kumayl-ar.mp3",
+        "reciter": "",
+        "sizeMb": 29.3,
+        "durationSec": 1895,
+        "sha256": "8a86371c78ddd15cfdb764780b03ace173bfb4013eedc19e157e592d6464f866"
+      }
+    }
+  }
+}
